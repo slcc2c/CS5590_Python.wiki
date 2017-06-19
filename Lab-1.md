@@ -4,3 +4,5 @@
 3. This is a number guess exercise. First pick a random digit via program i.e 0,1,2,3,4,5,6,7,8,9
 
 These tasks were implemented as python functions and can be found in [Part 1/Lab_1.py ](https://github.com/slcc2c/CS5590_Python/blob/master/Part%201/Lab_1.py). To run the functions just uncomment the corresponding print statements below each function in the code. 
+
+![Screenshot](http://imgur.com/a/sSZ4m)
