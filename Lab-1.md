@@ -5,4 +5,4 @@
 
 These tasks were implemented as python functions and can be found in [Part 1/Lab_1.py ](https://github.com/slcc2c/CS5590_Python/blob/master/Part%201/Lab_1.py). To run the functions just uncomment the corresponding print statements below each function in the code. 
 
-![Screenshot](http://imgur.com/a/sSZ4m)
+![Screenshot](http://i.imgur.com/XSR5GSq.png)
